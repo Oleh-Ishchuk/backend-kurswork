@@ -15,13 +15,39 @@
         border-bottom: 1px solid rgba(0, 0, 0, 0.1);
     }
 
-    .navbar .container-fluid {
-        max-width: 100%;
-        padding: 0;
+    .navbar .container {
+        max-width: 1320px;
+        padding: 0 15px;
         display: flex;
         justify-content: space-between;
         align-items: center;
         width: 100%;
+        margin: 0 auto;
+    }
+
+    /* Responsive container adjustments */
+    @media (max-width: 1200px) {
+        .navbar .container {
+            max-width: 1140px;
+        }
+    }
+
+    @media (max-width: 992px) {
+        .navbar .container {
+            max-width: 960px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .navbar .container {
+            max-width: 720px;
+        }
+    }
+
+    @media (max-width: 576px) {
+        .navbar .container {
+            max-width: 540px;
+        }
     }
 
     .navbar-brand {
@@ -401,7 +427,7 @@
             display: none !important;
         }
 
-        .navbar .container-fluid {
+        .navbar .container {
             flex-wrap: wrap;
         }
 
@@ -519,7 +545,7 @@
             display: none !important;
         }
 
-        .navbar .container-fluid {
+        .navbar .container {
             flex-wrap: wrap;
         }
 
@@ -700,7 +726,7 @@
 
 <body>
     <nav class="navbar navbar-expand-lg">
-        <div class="container-fluid">
+        <div class="container">
             <a class="navbar-brand" href="<?= url() ?>">
                 <i class="fas fa-dumbbell"></i>SportStore
             </a>
